@@ -18,4 +18,52 @@ Following ones will be written for each week:
 
 
 
+***
+
+**Week#4 & Week#5 & Week#6 & Week#7 & Week#8 Efforts**
+
+**Week#4:**
+ 
+Task: Research on Twitter API
+
+Type of work: Research
+
+Duration: 4 hours
+
+
+**Week#5**
+
+Task: Study on Django Framework
+
+Type of work: Research
+
+Duration: 6 hours
+
+
+**Week#6**
+
+Task: Study on Django Framework(1) & Start project by installing environment(2)
+
+Type of work: Research(1) & Task(2)
+
+Duration: 5 hours
+
+
+**Week#7**
+
+Task: Work on twitter API & create Django project
+
+Type of work: Task
+
+Duration: 5 hours
+
+
+**Week#8**
+
+Task: Research on sentiment analysis
+
+Type of work: Research
+
+Duration: 4 hours
+
 
