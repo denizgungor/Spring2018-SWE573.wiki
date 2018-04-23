@@ -1,1 +1,1 @@
-### Welcome to the Spring2018-SWE573 TweetEmoji Project's wiki!
+### Welcome to the Spring2018-SWE573 AnalyzeIT Project's wiki!
