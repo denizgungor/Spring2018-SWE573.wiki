@@ -1,4 +1,4 @@
-# TweetEmoji
+# AnalyzeIT
 
 TweetEmoji is a web application to determine positive, negative and neutral sentiments for a tested topic in tweets by using Twitter API.
 
