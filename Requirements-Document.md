@@ -1,23 +1,24 @@
 # AnalyzeIT
 
-TweetEmoji is a web application to determine positive, negative and neutral sentiments for a tested topic in tweets by using Twitter API.
+AnalyzeIT is a web application to determine positive, negative and neutral sentiments for a tested topic in tweets by using Twitter API.
 
 ## Functional Requirements
 1. User Accessibility
  
-   1.1 The user should be able to access to the application without login.
+   1.1 The user should be able to access to the application with login.
+   1.2 The user should be able to create an account with an email address and a password in the system.
 
 2. Search Operations
 
    2.1 The user should be able to write any 10 character keyword to text box.
 
-   2.2 The user should be able to search the tweet textbook which includes specific keywords that tweeted by Twitter users by clicking the search button.
+   2.2 The user should be able to search the tweets in Twitter which includes the keyword that tweeted by twitter users by clicking the search button.
 
-3. Emoji Analysis
+3. Sentiment Analysis
 
-   3.1 The system shall be able to analyze the tweets that includes specific keywords that typed by users according to sentiments.
+   3.1 The system shall be able to analyze the tweets that includes specific keywords that typed by application users according to sentiments.
    
-   3.2 The user should be able to see the sentiment analysis result for tweets which includes specific keywords that typed by user in a visual pie graph.
+   3.2 The user should be able to see the sentiment analysis result for tweets which includes specific keywords that typed by user in a visual stick graph.
 
    3.3 The user should be able to see the sentiment analysis result in positive, negative, neutral, and junk categories.
 
@@ -29,13 +30,13 @@ TweetEmoji is a web application to determine positive, negative and neutral sent
 
 1. The system shall fetch tweets from Twitter API.
 
-2. The system shall be compatible with Safari browser.
+2. The system shall be compatible with Safari and Chrome browser.
 
 
 ***
 ### Glossary:
 
-**User:** The user is the person who uses the application without login.
+**User:** The user is the person who uses the application with login.
 
 **Twitter user:** The Twitter user is the person who tweets in Twitter. 
 
