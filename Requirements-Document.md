@@ -23,7 +23,7 @@ AnalyzeIT is a web application to determine positive, negative and neutral senti
    
    3.2 The user should be able to see the sentiment analysis result for tweets which includes specific keywords that typed by user in a visual graph.
 
-   3.3 The user should be able to see the sentiment analysis result in positive, negative, neutral, and junk categories.
+   3.3 The user should be able to see the sentiment analysis result in positive, negative, neutral categories.
 
    3.4 The user should be able to see the number of tweets which includes specific keywords that typed by user.
 
