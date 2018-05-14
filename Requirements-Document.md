@@ -13,7 +13,7 @@ AnalyzeIT is a web application to determine positive, negative and neutral senti
 
 ### 2. Search Operations
 
-   2.1 The user should be able to write any 20 character keyword to text box.
+   2.1 The user should be able to write any 10 character keyword to text box.
 
    2.2 The user should be able to search the tweets in Twitter which includes the keyword that tweeted by twitter users by clicking the search button.
 
