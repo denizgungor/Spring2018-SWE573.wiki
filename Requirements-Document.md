@@ -7,7 +7,7 @@ AnalyzeIT is a web application to determine positive, negative and neutral senti
  
    1.1 The user should be able to access to the application with login.
 
-   1.2 The user should be able to create an account with an email address, username and a password in the system.
+   1.2 The user should be able to create an account with a username and a password in the system.
 
    1.3 The user should be able to logout from the system.
 
